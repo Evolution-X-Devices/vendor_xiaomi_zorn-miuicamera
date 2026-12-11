@@ -13,5 +13,6 @@ PRODUCT_PACKAGES += \
     libcamera_mianode_jni.xiaomi \
     libcameraopt_miuicamera \
     libcameraopt_jni \
+    vendor.xiaomi.hardware.quickcamera-V1-ndk_miuicamera \
     MiuiCamera \
     miui-cameraopt
